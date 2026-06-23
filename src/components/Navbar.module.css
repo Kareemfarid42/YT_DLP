@@ -1,0 +1,75 @@
+.header {
+  padding: 1.5rem 0;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+  position: sticky;
+  top: 0;
+  background-color: rgba(13, 13, 13, 0.8);
+  backdrop-filter: blur(10px);
+  z-index: 100;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.playIcon {
+  width: 36px;
+  height: 28px;
+  background-color: var(--primary-color);
+  border-radius: 6px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.playIcon svg {
+  width: 16px;
+  height: 16px;
+  color: white;
+}
+
+.logoText {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.1;
+}
+
+.logoText strong {
+  font-size: 1.1rem;
+  font-weight: 700;
+}
+
+.logoText span {
+  font-family: var(--font-handwriting);
+  font-size: 1rem;
+  color: var(--text-muted);
+}
+
+.navLinks {
+  display: flex;
+  gap: 2rem;
+}
+
+.navLinks a {
+  font-size: 0.95rem;
+  font-weight: 500;
+  color: #ccc;
+  transition: color 0.2s ease;
+}
+
+.navLinks a:hover {
+  color: white;
+}
+
+.ctaBtn {
+  font-size: 0.9rem;
+  padding: 0.6rem 1.2rem;
+}

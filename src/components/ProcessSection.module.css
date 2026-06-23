@@ -1,0 +1,105 @@
+.processSection {
+  padding: 6rem 0;
+  background-color: #080808;
+  border-top: 1px solid rgba(255, 255, 255, 0.05);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.headline {
+  text-align: center;
+  font-size: 2.5rem;
+  font-weight: 700;
+  margin-bottom: 4rem;
+}
+
+.timeline {
+  position: relative;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.dashedLine {
+  position: absolute;
+  top: 25px;
+  left: 5%;
+  right: 5%;
+  height: 2px;
+  background-image: linear-gradient(to right, var(--primary-color) 50%, transparent 50%);
+  background-size: 10px 2px;
+  z-index: 1;
+}
+
+.steps {
+  display: flex;
+  justify-content: space-between;
+  position: relative;
+  z-index: 2;
+}
+
+.step {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.stepNumber {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  background-color: var(--primary-color);
+  color: white;
+  font-size: 1.5rem;
+  font-weight: 700;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 1.5rem;
+  box-shadow: 0 0 0 10px #080808;
+}
+
+.stepTitle {
+  font-size: 1.1rem;
+  font-weight: 600;
+  margin-bottom: 1rem;
+  color: white;
+}
+
+.stepList {
+  list-style: none;
+  text-align: left;
+}
+
+.stepList li {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: var(--text-muted);
+  font-size: 0.9rem;
+  margin-bottom: 0.5rem;
+}
+
+.stepList svg {
+  width: 14px;
+  height: 14px;
+}
+
+@media (max-width: 768px) {
+  .dashedLine {
+    display: none;
+  }
+  
+  .steps {
+    flex-direction: column;
+    gap: 3rem;
+  }
+  
+  .step {
+    align-items: flex-start;
+  }
+  
+  .stepNumber {
+    box-shadow: none;
+  }
+}

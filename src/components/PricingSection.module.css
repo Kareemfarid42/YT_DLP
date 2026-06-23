@@ -1,0 +1,212 @@
+.pricingSection {
+  padding: 6rem 0;
+  background-color: var(--bg-color);
+}
+
+.headline {
+  text-align: center;
+  font-size: 2.5rem;
+  font-weight: 700;
+  margin-bottom: 4rem;
+}
+
+.pricingLayout {
+  display: flex;
+  gap: 2rem;
+}
+
+.pricingCards {
+  flex: 2;
+  display: flex;
+  gap: 1.5rem;
+}
+
+.card {
+  flex: 1;
+  background-color: var(--bg-card);
+  border: 1px solid var(--border-color);
+  border-radius: 12px;
+  padding: 2.5rem 2rem;
+  display: flex;
+  flex-direction: column;
+  position: relative;
+}
+
+.popularCard {
+  border: 2px solid var(--primary-color);
+  transform: scale(1.03);
+  z-index: 2;
+  background: linear-gradient(180deg, rgba(255,0,0,0.05) 0%, var(--bg-card) 100%);
+}
+
+.popularTag {
+  position: absolute;
+  top: -14px;
+  left: 50%;
+  transform: translateX(-50%);
+  background-color: var(--primary-color);
+  color: white;
+  padding: 4px 16px;
+  border-radius: 20px;
+  font-size: 0.8rem;
+  font-weight: 600;
+}
+
+.cardTitle {
+  font-size: 1.3rem;
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+  text-align: center;
+}
+
+.cardDesc {
+  color: var(--text-muted);
+  font-size: 0.85rem;
+  text-align: center;
+  margin-bottom: 1.5rem;
+  min-height: 40px;
+}
+
+.price {
+  text-align: center;
+  margin-bottom: 2rem;
+  border-bottom: 1px solid var(--border-color);
+  padding-bottom: 1.5rem;
+}
+
+.price strong {
+  font-size: 2.5rem;
+  font-weight: 800;
+}
+
+.price span {
+  color: var(--text-muted);
+  font-size: 0.9rem;
+}
+
+.featureList {
+  list-style: none;
+  margin-bottom: 2rem;
+  flex: 1;
+}
+
+.featureList li {
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+  font-size: 0.9rem;
+  color: #ccc;
+  margin-bottom: 1rem;
+}
+
+.featureList svg {
+  width: 16px;
+  height: 16px;
+  min-width: 16px;
+}
+
+.sidePanels {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.whyWorkCard {
+  background-color: var(--bg-card);
+  border: 1px solid var(--border-color);
+  border-radius: 12px;
+  padding: 2rem;
+  flex: 1;
+}
+
+.sideTitle {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 1.2rem;
+  margin-bottom: 1.5rem;
+}
+
+.sideTitle svg {
+  width: 24px;
+}
+
+.sideList {
+  list-style: none;
+}
+
+.sideList li {
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+  font-size: 0.9rem;
+  color: #ccc;
+  margin-bottom: 1rem;
+}
+
+.sideList svg {
+  width: 16px;
+}
+
+.notReadyCard {
+  background-color: rgba(255, 0, 0, 0.05);
+  border: 1px solid rgba(255, 0, 0, 0.2);
+  border-radius: 12px;
+  padding: 1.5rem;
+}
+
+.notReadyContent {
+  display: flex;
+  gap: 1rem;
+}
+
+.docIcon {
+  width: 40px;
+  height: 40px;
+  background-color: rgba(255, 0, 0, 0.1);
+  border-radius: 8px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-width: 40px;
+}
+
+.docIcon svg {
+  width: 20px;
+}
+
+.notReadyTitle {
+  font-size: 1rem;
+  color: var(--primary-color);
+  margin-bottom: 0.3rem;
+}
+
+.notReadyDesc {
+  font-size: 0.8rem;
+  color: #ccc;
+}
+
+@media (max-width: 1100px) {
+  .pricingLayout {
+    flex-direction: column;
+  }
+  
+  .sidePanels {
+    flex-direction: row;
+  }
+}
+
+@media (max-width: 768px) {
+  .pricingCards {
+    flex-direction: column;
+  }
+  
+  .popularCard {
+    transform: none;
+  }
+  
+  .sidePanels {
+    flex-direction: column;
+  }
+}

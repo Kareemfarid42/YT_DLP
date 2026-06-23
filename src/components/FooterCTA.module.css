@@ -1,0 +1,70 @@
+.ctaSection {
+  padding: 8rem 0;
+  background-color: #050505;
+  position: relative;
+  overflow: hidden;
+  border-top: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.container {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+.content {
+  max-width: 800px;
+  position: relative;
+  z-index: 10;
+}
+
+.headline {
+  font-size: 2.5rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
+}
+
+.subheadline {
+  color: var(--text-muted);
+  font-size: 1.1rem;
+  margin-bottom: 2.5rem;
+}
+
+.btn {
+  padding: 1rem 2.5rem;
+  font-size: 1.1rem;
+}
+
+.decoIcon {
+  position: absolute;
+  width: 150px;
+  z-index: 1;
+  filter: drop-shadow(0 10px 20px rgba(255, 0, 0, 0.2));
+  animation: float 5s ease-in-out infinite alternate;
+}
+
+.rocket {
+  bottom: -20px;
+  left: 0;
+  transform: rotate(15deg);
+}
+
+.target {
+  bottom: -20px;
+  right: 0;
+  animation-delay: 2s;
+}
+
+@keyframes float {
+  0% { transform: translateY(0); }
+  100% { transform: translateY(-15px); }
+}
+
+@media (max-width: 768px) {
+  .decoIcon {
+    width: 100px;
+    opacity: 0.5;
+  }
+}
